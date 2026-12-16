@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">Petter</string>
+
+    <!-- Màn hình Scheduler -->
+    <string name="scheduler_title">Lịch hôm nay (08:00 - 22:00)</string>
+    <string name="task_title_label">Tên công việc</string>
+    <string name="task_title_placeholder">Ví dụ: Ôn tập cấu trúc dữ liệu</string>
+    <string name="task_duration_label">Thời lượng (phút)</string>
+    <string name="task_priority_label">Mức ưu tiên (1 cao nhất - 5 thấp nhất)</string>
+    <string name="add_task_button">Thêm việc</string>
+
+    <string name="timeline_section_title">Khung giờ đã xếp</string>
+    <string name="timeline_empty">Chưa có công việc nào. Hãy thêm việc ở trên nhé!</string>
+    <string name="task_meta_format">Ưu tiên %1$d • %2$d phút</string>
+    <string name="task_pinned_badge">Đã ghim giờ</string>
+    <string name="complete_task_button">Xong</string>
+    <string name="edit_task_button">Sửa</string>
+    <string name="delete_task_button">Xóa</string>
+
+    <string name="unscheduled_section_title">Chưa xếp được (tràn giờ / trùng giờ ghim)</string>
+    <string name="sleep_reminder_note">Gợi ý: Lịch hôm nay đã kín tới 22:00, bạn nên nghỉ ngơi và đi ngủ sớm nhé!</string>
+
+    <string name="postponed_section_title">Đã dời sang ngày mai</string>
+    <string name="move_to_today_button">Về hôm nay</string>
+
+    <!-- Hộp thoại sửa / dời việc -->
+    <string name="edit_dialog_title">Sửa / Dời việc</string>
+    <string name="pin_time_switch_label">Ghim giờ bắt đầu cố định</string>
+    <string name="pin_hour_label">Giờ (8-21)</string>
+    <string name="pin_minute_label">Phút (0-59)</string>
+    <string name="postpone_tomorrow_switch_label">Dời sang ngày mai</string>
+    <string name="save_button">Lưu</string>
+    <string name="cancel_button">Hủy</string>
+
+    <string name="validation_empty_title">Vui lòng nhập tên công việc</string>
+    <string name="validation_invalid_duration">Thời lượng phải lớn hơn 0 phút</string>
+    <string name="validation_invalid_pinned_time">Giờ ghim phải nằm trong khoảng 08:00 - 21:59</string>
+    <string name="fake_pet_event_received">Pet đã nhận sự kiện hoàn thành việc #%1$d (+%2$d phút)!</string>
+    <string name="fake_pet_checkin_received">Pet đã nhận Check-in %1$s!</string>
+
+    <!-- Check-in & Thông báo sáng/tối -->
+    <string name="checkin_button">Check-in</string>
+    <string name="test_notification_button">Test TB</string>
+    <string name="checkin_dialog_title">Check-in hằng ngày</string>
+    <string name="checkin_morning_label">Buổi sáng</string>
+    <string name="checkin_evening_label">Buổi tối</string>
+    <string name="checkin_mood_label">Tâm trạng hôm nay (tùy chọn)</string>
+    <string name="checkin_mood_placeholder">Ví dụ: Hôm nay rất tập trung!</string>
+    <string name="checkin_submit_button">Gửi Check-in</string>
+
+    <string name="notification_channel_name">Nhắc nhở hằng ngày</string>
+    <string name="notification_channel_desc">Thông báo nhắc check-in buổi sáng và buổi tối</string>
+    <string name="notification_morning_title">Chào buổi sáng!</string>
+    <string name="notification_morning_body">Hãy check-in và xem lịch Time Blocking hôm nay nhé.</string>
+    <string name="notification_evening_title">Cuối ngày rồi!</string>
+    <string name="notification_evening_body">Check-in buổi tối để tổng kết ngày cùng thú cưng nhé.</string>
+    <string name="notification_permission_denied">Bạn chưa cấp quyền thông báo cho app.</string>
+</resources>
